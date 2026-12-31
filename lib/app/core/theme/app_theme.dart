@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:salahtick/app/core/theme/app_radii.dart';
 
 import 'app_colors.dart';
 import 'app_typography.dart';
@@ -33,25 +34,30 @@ class AppTheme {
     labelLarge: AppTypography.label,
   );
 
+  static final CardThemeData _cardTheme = CardThemeData(
+    color: AppColors.surface,
+    elevation: 0,
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(AppRadius.lg),
+      side: const BorderSide(color: AppColors.border),
+    ),
+  );
+
+  static final AppBarThemeData _appBarTheme = AppBarThemeData(
+    backgroundColor: AppColors.background,
+    foregroundColor: AppColors.textPrimary,
+    elevation: 0,
+    scrolledUnderElevation: 0,
+    titleTextStyle: _textTheme.titleLarge,
+  );
+
   static final ThemeData light = ThemeData(
     fontFamily: 'PlusJakartaSans',
     colorScheme: _colorScheme,
     textTheme: _textTheme,
     scaffoldBackgroundColor: AppColors.background,
-    appBarTheme: AppBarThemeData(
-      backgroundColor: AppColors.background,
-      foregroundColor: AppColors.textPrimary,
-      elevation: 0,
-      scrolledUnderElevation: 0,
-      titleTextStyle: _textTheme.titleLarge,
-    ),
-    cardTheme: CardThemeData(
-      color: AppColors.surface,
-      elevation: 0,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16),
-        side: const BorderSide(color: AppColors.border),
-      ),
-    ),
+    appBarTheme: _appBarTheme,
+
+    cardTheme: _cardTheme,
   );
 }
