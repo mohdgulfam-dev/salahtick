@@ -38,6 +38,8 @@ dependencies:
   phosphor_icons: ^3.0.1
   lucide_icons_flutter: ^4.0.5
   go_router: ^18.2.1
+  adhan_dart: ^2.0.2
+  intl: ^0.20.3
 dev_dependencies:
   flutter_test:
     sdk: flutter
