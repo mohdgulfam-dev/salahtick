@@ -7,6 +7,7 @@ class PrayerTimesSource {
   }) {
     final coordinates = Coordinates(latitude, longitude);
     final params = CalculationMethodParameters.muslimWorldLeague();
+    params.madhab = Madhab.hanafi;
     return PrayerTimes(
       date: DateTime.now(),
       coordinates: coordinates,

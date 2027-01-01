@@ -36,10 +36,10 @@ class AppTheme {
 
   static final CardThemeData _cardTheme = CardThemeData(
     color: AppColors.surface,
+    margin: const EdgeInsets.all(0),
     elevation: 0,
     shape: RoundedRectangleBorder(
       borderRadius: BorderRadius.circular(AppRadius.lg),
-      side: const BorderSide(color: AppColors.border),
     ),
   );
 

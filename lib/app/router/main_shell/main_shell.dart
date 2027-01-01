@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
+
 import 'widgets/app_navigation_bar.dart';
+
 import 'package:go_router/go_router.dart';
 
 class MainShell extends StatelessWidget {
@@ -9,7 +11,7 @@ class MainShell extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: navigationShell,
+      body: SafeArea(child: navigationShell),
       bottomNavigationBar: AppNavigationBar(
         selectedIndex: navigationShell.currentIndex,
         onDestinationSelected: (index) {

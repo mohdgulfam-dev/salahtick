@@ -2,8 +2,6 @@ import 'package:material_ui/material_ui.dart';
 import 'package:salahtick/app/core/theme/app_theme.dart';
 import 'package:salahtick/app/router/app_router.dart';
 
-
-
 void main() {
   runApp(MyApp());
 }
